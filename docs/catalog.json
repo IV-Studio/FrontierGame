@@ -7,7 +7,7 @@
       "path": "assets/boards/board-main-e46ceed54f.png",
       "width": 4096,
       "height": 2960,
-      "revision": "f3d58f7157"
+      "revision": "d23a433d39"
     }
   ],
   "cards": [
@@ -17,7 +17,7 @@
       "path": "assets/cards/card-action-guide-6323e6fee4.png",
       "width": 506,
       "height": 729,
-      "revision": "32b6b7b4d4"
+      "revision": "d06a6662c2"
     },
     {
       "title": "Region Bonus Guide",
@@ -25,7 +25,7 @@
       "path": "assets/cards/card-region-bonus-guide-800eb32bd9.png",
       "width": 759,
       "height": 1098,
-      "revision": "9f711bb71c"
+      "revision": "d1aacb8548"
     }
   ],
   "references": [],
@@ -218,76 +218,12 @@
       "revision": "989ae47648"
     },
     {
-      "title": "Region Bonus",
-      "figmaId": "714:821",
-      "path": "assets/tokens/action-tile-2-7107aa55c8.png",
-      "width": 426,
-      "height": 426,
-      "revision": "649b646ee8"
-    },
-    {
-      "title": "Build 3 — Blue",
-      "figmaId": "714:652",
-      "path": "assets/tokens/action-tile-3.png",
-      "width": 427,
-      "height": 427,
-      "revision": "c6c06dbd7d"
-    },
-    {
-      "title": "Action Upgrade +2",
-      "figmaId": "714:818",
-      "path": "assets/tokens/action-tile-6-813e8438d5.png",
-      "width": 426,
-      "height": 426,
-      "revision": "d2a8f29a2f"
-    },
-    {
       "title": "Build 3",
       "figmaId": "714:630",
       "path": "assets/tokens/action-tile-7-7d3d7a7703.png",
       "width": 426,
       "height": 426,
       "revision": "d137d4bdfe"
-    },
-    {
-      "title": "Move — Blue Yellow Gray",
-      "figmaId": "714:718",
-      "path": "assets/tokens/action-tile-9.png",
-      "width": 427,
-      "height": 427,
-      "revision": "3d2c6d9614"
-    },
-    {
-      "title": "Build 3 — Gray",
-      "figmaId": "714:674",
-      "path": "assets/tokens/action-tile-11.png",
-      "width": 427,
-      "height": 427,
-      "revision": "2529bdb0a3"
-    },
-    {
-      "title": "Build 3 — Red",
-      "figmaId": "714:696",
-      "path": "assets/tokens/action-tile-12.png",
-      "width": 427,
-      "height": 427,
-      "revision": "311d42f308"
-    },
-    {
-      "title": "Move — Blue Yellow",
-      "figmaId": "714:744",
-      "path": "assets/tokens/action-tile-13.png",
-      "width": 427,
-      "height": 427,
-      "revision": "1b44f97706"
-    },
-    {
-      "title": "Move — Yellow Red",
-      "figmaId": "714:770",
-      "path": "assets/tokens/action-tile-14.png",
-      "width": 427,
-      "height": 427,
-      "revision": "d6157b7006"
     },
     {
       "title": "Build 3 — Any Region",

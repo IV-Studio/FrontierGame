@@ -207,15 +207,7 @@ def main() -> None:
 
     action_tiles = [
         ("action-tile-1", "Build 4", "714:796", "page8-tile-796"),
-        ("action-tile-2", "Region Bonus", "714:821", "page8-tile-821"),
-        ("action-tile-3", "Build 3 — Blue", "714:652", "page8-tile-652"),
-        ("action-tile-6", "Action Upgrade +2", "714:818", "page8-tile-818"),
         ("action-tile-7", "Build 3", "714:630", "page8-tile-630"),
-        ("action-tile-9", "Move — Blue Yellow Gray", "714:718", "page8-tile-718"),
-        ("action-tile-11", "Build 3 — Gray", "714:674", "page8-tile-674"),
-        ("action-tile-12", "Build 3 — Red", "714:696", "page8-tile-696"),
-        ("action-tile-13", "Move — Blue Yellow", "714:744", "page8-tile-744"),
-        ("action-tile-14", "Move — Yellow Red", "714:770", "page8-tile-770"),
         ("action-tile-15", "Build 3 — Any Region", "718:3057", "page8-tile-718-3057"),
         ("action-tile-16", "Build 4 — Any Region", "718:3079", "page8-tile-718-3079"),
         ("action-tile-17", "Build 5 — Any Region", "718:3101", "page8-tile-718-3101"),
