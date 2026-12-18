@@ -1,13 +1,13 @@
 {
-  "source": "Figma Page 8 Game components slice 714:2102; supplemental dice and branched actions from Page 7",
+  "source": "Main board from Figma Page 9 frame 742:2380; other components from Page 8, with supplemental dice and branched actions from Page 7",
   "boards": [
     {
       "title": "Main board",
-      "figmaId": "714:2218",
+      "figmaId": "742:2380",
       "path": "assets/boards/board-main-e46ceed54f.png",
       "width": 4096,
-      "height": 2960,
-      "revision": "d8352f6282"
+      "height": 3266,
+      "revision": "0b93730390"
     }
   ],
   "cards": [

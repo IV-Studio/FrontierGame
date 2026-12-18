@@ -165,12 +165,12 @@ def individual_sheet(name: str, count: int, columns: int, rows: int,
 def main() -> None:
     DOCS.mkdir(exist_ok=True)
     publish = Publisher()
-    catalog = {"source": "Figma Page 8 Game components slice 714:2102; supplemental dice and branched actions from Page 7", "boards": [],
+    catalog = {"source": "Main board from Figma Page 9 frame 742:2380; other components from Page 8, with supplemental dice and branched actions from Page 7", "boards": [],
                "cards": [], "references": [], "decks": [], "dice": [], "tokens": [],
                "branchedActions": []}
 
     for slug, title, figma_id in [
-        ("board-main", "Main board", "714:2218"),
+        ("board-main", "Main board", "742:2380"),
     ]:
         catalog["boards"].append({"title": title, "figmaId": figma_id,
                                    **publish(load(slug), "boards", slug)})
